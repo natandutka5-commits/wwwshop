@@ -1,0 +1,2 @@
+# wwwshop
+moja stronka internetowa 
